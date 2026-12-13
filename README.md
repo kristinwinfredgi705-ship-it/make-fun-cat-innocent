@@ -6,7 +6,7 @@
 
 An orange tabby sits bolt upright with both front paws raised in surrender, halo slightly askew and sparkling, brows knitted in pleading innocence, eyes brimming, one nervous sweat drop flying off — beside a tipped-over flowerpot. Muddy pawprints climb the wallpaper under the crooked picture and march across the rug from the spilled soil straight to its own feet. One raised paw is still smudged with soil, a leaf is stuck to its head, and there is dirt on its cheek. It has no idea how any of this happened.
 
-The picture is drawn entirely by code (Pillow primitives at 2x, downscaled to 1024x1024); no image files are embedded.
+The picture is drawn entirely by code using only the Python standard library: hand-written shape primitives rasterise the scene into an RGB frame buffer at 2x, box-downsampled to 1024x1024 and encoded as PNG by hand (zlib + struct). No third-party packages, no embedded image files.
 
 ## Run it
 
